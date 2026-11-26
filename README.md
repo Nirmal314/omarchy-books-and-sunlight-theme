@@ -1,26 +1,24 @@
 A dark theme for [Omarchy](https://omarchy.org), themed around books and sunlight.
+
 ## Preview
 
 <p align="center">
-  <img src="preview/p-1.png" alt="Theme Preview 1">
+  <img src="preview.png" alt="Theme Preview">
 </p>
 <p align="center">
-  <img src="preview/p-2.png" alt="Theme Preview 2">
-</p>
-<p align="center">
-  <img src="preview/p-3.png" alt="Theme Preview 3">
+  <img src="preview/p-1.png" alt="Theme Preview 1" width="30%">
+  <img src="preview/p-2.png" alt="Theme Preview 2" width="30%">
+  <img src="preview/p-3.png" alt="Theme Preview 3" width="30%">
 </p>
 
 ## Wallpapers
 
 <p align="center">
-  <img src="backgrounds/b-1.jpg" alt="Theme Background 1" width="30%">
-  <img src="backgrounds/b-2.jpg" alt="Theme Background 2" width="30%">
-  <img src="backgrounds/b-3.jpg" alt="Theme Background 3" width="30%">
-</p>
-<p align="center">
-  <img src="backgrounds/b-4.jpg" alt="Theme Background 4" width="30%">
-  <img src="backgrounds/b-5.jpg" alt="Theme Background 5" width="30%">
+  <img src="backgrounds/b-1.jpg" alt="Theme Background 1" width="18%">
+  <img src="backgrounds/b-2.jpg" alt="Theme Background 2" width="18%">
+  <img src="backgrounds/b-3.jpg" alt="Theme Background 3" width="18%">
+  <img src="backgrounds/b-4.jpg" alt="Theme Background 4" width="18%">
+  <img src="backgrounds/b-5.jpg" alt="Theme Background 5" width="18%">
 </p>
 
 ## Installation
@@ -28,22 +26,8 @@ A dark theme for [Omarchy](https://omarchy.org), themed around books and sunligh
 To install this theme:
 
 ```bash
-omarchy-theme-install https://github.com/Nirmal314/omarchy-books-and-sunlight-theme
+omarchy theme install https://github.com/Nirmal314/omarchy-books-and-sunlight-theme
 ```
-
-## Compatibility
-
-This theme includes configurations for:
-
-- **Terminal Emulators**: Alacritty, Foot, Ghostty, Kitty
-- **Window Manager**: Hyprland, Hyprlock
-- **Bar**: Waybar
-- **Application Launcher**: Wofi, Walker
-- **Notification Daemon**: Mako
-- **Editor**: Neovim, Zed
-- **System Monitor**: btop
-- **Browser**: Chromium
-- **Other**: Zellij, Vencord, SwayOSD, Warp
 
 ## Color Palette
 
@@ -53,7 +37,7 @@ This theme includes configurations for:
     <td align="center"><img src="https://singlecolorimage.com/get/1a1a1a/60x20"/><br><sub>Lighter BG</sub><br><code>#1a1a1a</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/1a1a1a/60x20"/><br><sub>Selection</sub><br><code>#1a1a1a</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/686163/60x20"/><br><sub>Muted</sub><br><code>#686163</code></td>
-    <td align="center"><img src="https://singlecolorimage.com/get/C8A889/60x20"/><br><sub>Foreground</sub><br><code>#C8A889</code></td>
+    <td align="center"><img src="https://singlecolorimage.com/get/c8a889/60x20"/><br><sub>Foreground</sub><br><code>#c8a889</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/ab695e/60x20"/><br><sub>Accent</sub><br><code>#ab695e</code></td>
   </tr>
   <tr>
@@ -70,11 +54,6 @@ This theme includes configurations for:
     <td align="center"><img src="https://singlecolorimage.com/get/d49b68/60x20"/><br><sub>Bright Red</sub><br><code>#d49b68</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/f6d373/60x20"/><br><sub>Bright Green</sub><br><code>#f6d373</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/ffe97d/60x20"/><br><sub>Bright Yellow</sub><br><code>#ffe97d</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://singlecolorimage.com/get/ffa375/60x20"/><br><sub>Bright Magenta</sub><br><code>#ffa375</code></td>
-    <td align="center"><img src="https://singlecolorimage.com/get/fef374/60x20"/><br><sub>Bright Cyan</sub><br><code>#fef374</code></td>
     <td align="center"><img src="https://singlecolorimage.com/get/c19a78/60x20"/><br><sub>Orange</sub><br><code>#c19a78</code></td>
-    <td align="center"><img src="https://singlecolorimage.com/get/745c48/60x20"/><br><sub>Brown</sub><br><code>#745c48</code></td>
   </tr>
 </table>
